@@ -1,7 +1,7 @@
 {
     "Group": "com.pseudoelephant",
     "Name": "arcanerelay",
-    "Version": "1.3.6",
+    "Version": "1.3.7",
     "Description": "Arcane Relay allows you to create and play with a magical automation and logic system in Hytale.",
     "Authors": [
         {
@@ -12,7 +12,7 @@
         }
     ],
     "Website": "https://github.com/PseudoElephant/ArcaneRelay",
-    "ServerVersion": ">=0.7.0 <0.8.0",
+    "ServerVersion": ">=0.8.0 <0.9.0",
     "Dependencies": {
         "Hytale:AssetModule": "*",
         "Hytale:EntityModule": "*"

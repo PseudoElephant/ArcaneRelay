@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v1.3.7 - Dec 10, 2026
+- Update to work with Hytale v0.8.0
+- Migrated the project architecture to use Gradle instead of Maven. This decision was made as there was additional tooling available for Hytale modding with a Gradle based repository.
+- Started using [HytaleTools](https://github.com/AzureDoom/Hytale-Gradle-Plugin)
+- Modified README.md to have up to date instruction on the project setup.
+- Added two changelog files. `changlog-full.md` and `changlog.md` and updated them accordingly.
+- Added Hytale Publisher build properties and setup.
+- Added github workflow for enforcing a changelog.md file change on merge with master. 
+- Added gradle-wrapper.jar to the project for easier setup
+
 ## v1.3.6 - Oct 12, 2026
 - Update to work with Hytale v0.7.0.
 - No user facing changes, just updated codebase to fix breaking changes introduced during the v0.7.0 upgrade. Now using some newer functionality and lots of codebase cleanup in progress.
