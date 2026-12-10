@@ -54,8 +54,6 @@ public final class ActivationBinding implements JsonAssetWithMap<String, Default
     private AssetExtraInfo.Data data;
     private String id;
 
-
-    @Nonnull
     @Override
     public String getId() {
         return id;
@@ -63,12 +61,14 @@ public final class ActivationBinding implements JsonAssetWithMap<String, Default
 
     /** Block type key → activation id (reference to Item/Activations asset). */
     @Nonnull
+    @SuppressWarnings("null")
     public Map<String, String> getBindings() {
         return bindings != null ? bindings : Collections.emptyMap();
     }
 
     /** Substring → activation id; if block type key contains the substring, use this activation (longest match wins). */
     @Nonnull
+    @SuppressWarnings("null")
     public Map<String, String> getContainsBindings() {
         return containsBindings != null ? containsBindings : Collections.emptyMap();
     }
@@ -137,11 +137,13 @@ public final class ActivationBinding implements JsonAssetWithMap<String, Default
                 bestLen = e.getKey().length();
             }
         }
+
         return bestActivation != null ? bestActivation : defaultActivationId;
     }
 
     /** Returns the merged bindings map (block type key → activation id). */
     @Nonnull
+    @SuppressWarnings("null")
     public static Map<String, String> getBlockToActivationId() {
         return Collections.unmodifiableMap(blockToActivationId);
     }
